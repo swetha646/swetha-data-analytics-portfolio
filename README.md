@@ -2,13 +2,13 @@
 
 A modern, responsive, and professional personal portfolio website designed for a **Data Analyst / Computer Science Student / Fresher**. 
 
-Built with **HTML5, CSS3, Bootstrap 5, and JavaScript**, featuring a clean, modern professional **Data Analytics portfolio theme** with Primary Navy (`#172B4D`), Teal Accent (`#0F8B8D`), soft neutral background (`#F4F6F8`), crisp white cards (`#FFFFFF`), subtle shadows, smooth scrolling, interactive cards, and dynamic JavaScript effects.
+Built with **HTML5, CSS3, Bootstrap 5, and JavaScript**, featuring a clean, modern professional **dark Data Analytics portfolio theme** with deep slate backgrounds, soft white text, muted teal accents, subtle borders, smooth scrolling, interactive cards, and dynamic JavaScript effects.
 
 ---
 
 ## 📸 Preview Highlights
 
-- **Modern Data Analytics Aesthetic**: Executive palette with Primary Navy (`#172B4D`), Teal Accent (`#0F8B8D`), Background (`#F4F6F8`), Card Background (`#FFFFFF`), and Secondary Text (`#526174`).
+- **Modern Dark Data Analytics Aesthetic**: Deep slate backgrounds, soft white text, muted teal accents, subtle borders, and restrained hover effects.
 - **Hero Section**: Dynamic typewriter text effect rotating between:
   - Data Analyst
   - BI Analyst
@@ -39,6 +39,7 @@ portfolio/
 ├── README.md                   # Documentation, customization guide & setup instructions
 └── assets/
     └── images/
+        ├── swetha_p_Resume.pdf # Resume linked from the homepage
         ├── profile.jpg         # Profile avatar placeholder
         ├── project-ai-blog.jpg # Mockup for AI Blogging project
         ├── project-house-prices.jpg # Mockup for House Prices EDA
@@ -93,8 +94,9 @@ This project was built with clean, well-commented code so you can easily replace
     ```
   * Replace these strings with your own titles (e.g. `FRONTEND DEVELOPER`, `DATA SCIENTIST`).
 
-### 2. Replace the Profile Picture & Project Images
+### 2. Replace the Profile Picture, Resume & Project Images
 * Replace `assets/images/profile.jpg` with your own square photo (`.jpg` or `.png`).
+* Replace `assets/images/swetha_p_Resume.pdf` with your own resume PDF to update the homepage Resume button.
 * Replace the project images in `assets/images/` with screenshots of your own apps or Jupyter notebooks.
 
 ### 3. Add or Modify Skills
