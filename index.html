@@ -545,7 +545,48 @@
           </div>
         </div>
 
-        <!-- Project 2: House Prices EDA -->
+        <!-- Project 2: IBM Telco – Customer Churn & Revenue Analysis -->
+        <div class="col-lg-4 col-md-6">
+          <div class="project-card h-100">
+            <div class="project-img-wrapper dark-stage position-relative overflow-hidden">
+              <img src="assets/images/cover page.png" alt="IBM Telco – Customer Churn &amp; Revenue Analysis dashboard cover" class="img-fluid project-img-contain">
+              <div class="project-overlay d-flex align-items-center justify-content-center gap-2">
+                <button type="button" class="btn btn-sm btn-light rounded-pill px-3" data-bs-toggle="modal" data-bs-target="#ibmTelcoModal">
+                  <i class="fa-solid fa-circle-info me-1"></i> Quick View
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body p-4 d-flex flex-column">
+              <div class="project-tags mb-3 d-flex flex-wrap gap-1">
+                <span class="badge tag-badge">Power BI</span>
+                <span class="badge tag-badge">Power Query</span>
+                <span class="badge tag-badge">DAX</span>
+                <span class="badge tag-badge">Data Cleaning &amp; Transformation</span>
+                <span class="badge tag-badge">Data Visualization</span>
+                <span class="badge tag-badge">Business Intelligence</span>
+                <span class="badge tag-badge">Exploratory Data Analysis</span>
+              </div>
+
+              <h3 class="h5 project-title mb-2 card-title-dark">IBM Telco – Customer Churn &amp; Revenue Analysis</h3>
+
+              <p class="project-desc text-secondary-custom flex-grow-1">
+                Analysis of IBM Telco customer data to explore churn behaviour, revenue performance, retention patterns, and opportunities to strengthen customer loyalty.
+              </p>
+
+              <div class="project-actions pt-3 border-top border-secondary-subtle">
+                <a href="https://github.com/swetha646/Power-BI_projects/blob/main/IBM%20Telco%20%E2%80%93%20Customer%20Churn%20%26%20Revenue%20Analytics.pbix" target="_blank" rel="noopener noreferrer" class="btn btn-outline-glow btn-sm">
+                  <i class="fa-brands fa-github me-1"></i> View Project on GitHub
+                </a>
+                <button type="button" class="btn btn-primary-gradient btn-sm" data-bs-toggle="modal" data-bs-target="#ibmTelcoModal">
+                  <i class="fa-regular fa-images me-1"></i> View Dashboards
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: House Prices EDA -->
         <div class="col-lg-4 col-md-6">
           <div class="project-card h-100">
             <div class="project-img-wrapper light-stage position-relative overflow-hidden">
@@ -584,7 +625,7 @@
           </div>
         </div>
 
-        <!-- Project 3: Softroniics – Business Intelligence & Performance Analytics -->
+        <!-- Project 4: Softroniics – Business Intelligence & Performance Analytics -->
         <div class="col-lg-4 col-md-6">
           <div class="project-card h-100">
             <div class="project-img-wrapper dark-stage position-relative overflow-hidden">
@@ -615,14 +656,14 @@
                   <i class="fa-brands fa-github me-1"></i> View Project in GitHub
                 </a>
                 <a href="#projects" class="btn btn-primary-gradient btn-sm" data-bs-toggle="modal" data-bs-target="#projectModal3">
-                  <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> View Report
+                  <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> View Dashboards
                 </a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Project 4: Vehicle Shipping Data Analysis -->
+        <!-- Project 5: Vehicle Shipping Data Analysis -->
         <div class="col-lg-4 col-md-6">
           <div class="project-card h-100">
             <div class="project-img-wrapper light-stage position-relative overflow-hidden">
@@ -754,9 +795,9 @@
       </div>
 
       <div class="row g-5">
-        <!-- Left: Contact Details & Service Integration Note -->
+        <!-- Left: Contact Details -->
         <div class="col-lg-5">
-          <div class="contact-info-card p-4 p-md-5 h-100">
+          <div class="contact-info-card d-flex flex-column justify-content-center p-4 p-md-5 h-100">
             <h3 class="h4 mb-4 card-title-dark">Let's Connect</h3>
             <p class="text-secondary-custom mb-4">
               I am actively looking for Entry-Level Data Analyst and Business Intelligence roles. Let's discuss how my analytical skills can add value to your team.
@@ -804,19 +845,6 @@
                 <i class="fa-brands fa-linkedin-in"></i>
               </a>
             </div>
-
-            <!-- Beginner Workshop Guidance Box -->
-            <div class="alert alert-info-dark p-3 rounded-3" role="alert">
-              <div class="d-flex gap-2">
-                <i class="fa-solid fa-circle-info mt-1 accent-text"></i>
-                <div>
-                  <strong class="text-navy d-block mb-1">Backend Notice for Students:</strong>
-                  <small class="text-secondary-custom">
-                    This form demonstrates frontend JavaScript validation. To receive live emails from this page, connect it to a free form backend like <a href="https://formspree.io" target="_blank" class="accent-link">Formspree</a>, <a href="https://www.emailjs.com" target="_blank" class="accent-link">EmailJS</a>, or a custom Python/Node server.
-                  </small>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -827,7 +855,7 @@
             <p class="text-secondary-custom mb-4">Fill out the fields below to get in touch with me directly.</p>
 
             <!-- Form with HTML5 & JS Validation -->
-            <form id="contactForm" novalidate>
+            <form id="contactForm" action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfah0NQP10hF8Tax3EgNOFlUE07x6FDpLnts4BPzz8PTxRsmA/formResponse" method="POST" target="contactFormResponseFrame" novalidate>
               <!-- Alert feedback placeholder -->
               <div id="formAlert" class="alert d-none mb-4" role="alert"></div>
 
@@ -835,7 +863,7 @@
                 <!-- Name Field -->
                 <div class="col-md-6">
                   <div class="form-floating mb-3">
-                    <input type="text" class="form-control custom-input" id="senderName" placeholder="Your Full Name" required>
+                    <input type="text" class="form-control custom-input" id="senderName" name="entry.1701754931" placeholder="Your Full Name" required>
                     <label for="senderName">Your Full Name *</label>
                     <div class="invalid-feedback">Please enter your name.</div>
                   </div>
@@ -844,7 +872,7 @@
                 <!-- Email Field -->
                 <div class="col-md-6">
                   <div class="form-floating mb-3">
-                    <input type="email" class="form-control custom-input" id="senderEmail" placeholder="name@example.com" required>
+                    <input type="email" class="form-control custom-input" id="senderEmail" name="entry.174728912" placeholder="name@example.com" required>
                     <label for="senderEmail">Email Address *</label>
                     <div class="invalid-feedback">Please enter a valid email address.</div>
                   </div>
@@ -853,7 +881,7 @@
                 <!-- Subject Field -->
                 <div class="col-12">
                   <div class="form-floating mb-3">
-                    <input type="text" class="form-control custom-input" id="subject" placeholder="Project or Opportunity" required>
+                    <input type="text" class="form-control custom-input" id="subject" name="entry.1341641747" placeholder="Project or Opportunity" required>
                     <label for="subject">Subject *</label>
                     <div class="invalid-feedback">Please provide a subject.</div>
                   </div>
@@ -862,7 +890,7 @@
                 <!-- Message Field -->
                 <div class="col-12">
                   <div class="form-floating mb-4">
-                    <textarea class="form-control custom-input text-area-tall" placeholder="Leave a message here" id="message" style="height: 140px" required></textarea>
+                    <textarea class="form-control custom-input text-area-tall" id="message" name="entry.578692429" placeholder="Leave a message here" style="height: 140px" required></textarea>
                     <label for="message">Your Message *</label>
                     <div class="invalid-feedback">Please write your message.</div>
                   </div>
@@ -870,13 +898,32 @@
 
                 <!-- Submit Button -->
                 <div class="col-12">
-                  <button type="submit" class="btn btn-primary-gradient w-100 py-3 fw-bold" id="submitBtn">
-                    <span id="btnText"><i class="fa-regular fa-paper-plane me-2"></i>Send Message</span>
-                    <span id="btnSpinner" class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                  <button type="submit" class="btn btn-primary-gradient w-100 py-3 fw-bold">
+                    <i class="fa-regular fa-paper-plane me-2"></i>Send Message
                   </button>
                 </div>
               </div>
             </form>
+            <iframe id="contactFormResponseFrame" name="contactFormResponseFrame" class="d-none" title="Google Form submission response"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade custom-modal" id="contactConfirmationModal" tabindex="-1" aria-labelledby="contactConfirmationModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-secondary-subtle">
+            <h5 class="modal-title card-title-dark fw-bold" id="contactConfirmationModalLabel">
+              <i class="fa-solid fa-circle-check text-success me-2"></i>Message Sent
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center py-4">
+            <p class="text-secondary-custom mb-0">Thank you for reaching out! Your message has been submitted successfully.</p>
+          </div>
+          <div class="modal-footer border-secondary-subtle">
+            <button type="button" class="btn btn-primary-gradient" data-bs-dismiss="modal">Done</button>
           </div>
         </div>
       </div>
@@ -1500,6 +1547,169 @@
             </button>
             <button type="button" class="btn btn-secondary-glass btn-sm" data-bs-dismiss="modal">Close Preview</button>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- IBM Telco – Customer Churn & Revenue Analysis -->
+  <div class="modal fade custom-modal" id="ibmTelcoModal" tabindex="-1" aria-labelledby="ibmTelcoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable gallery-modal-dialog">
+      <div class="modal-content glass-card">
+        <div class="modal-header border-secondary-subtle py-3 px-4">
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <h5 class="modal-title card-title-dark fw-bold mb-0" id="ibmTelcoModalLabel">
+              <i class="fa-solid fa-chart-line accent-text me-2"></i>IBM Telco – Customer Churn &amp; Revenue Analysis
+            </h5>
+            <span class="badge skill-badge"><i class="fa-solid fa-table-columns me-1"></i> 5 Dashboards</span>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body p-3 p-md-4">
+          <section class="mb-4">
+            <h6 class="card-title-dark fw-bold"><i class="fa-solid fa-circle-info text-teal me-2"></i>Project Overview</h6>
+            <p class="text-secondary-custom mb-2">
+              This project focuses on analyzing customer churn and revenue performance using IBM Telco customer data. The analysis explores customer demographics, service usage, subscription patterns, payment methods and contract types to understand customer behaviour and identify factors influencing customer churn.
+            </p>
+            <p class="text-secondary-custom mb-0">
+              It also examines revenue performance, customer retention and churn-related revenue loss to uncover meaningful business insights. The goal is to help businesses understand customer attrition, identify retention opportunities and make data-driven decisions to improve customer loyalty and revenue growth.
+            </p>
+          </section>
+
+          <section class="mb-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 border-bottom border-secondary-subtle pb-2 mb-3">
+              <h6 class="card-title-dark fw-bold mb-0"><i class="fa-solid fa-images text-teal me-2"></i>Dashboard Gallery</h6>
+              <span class="badge skill-badge-xs">Select a dashboard for a larger view</span>
+            </div>
+
+            <div id="ibmTelcoDashboardsGrid">
+              <div class="row g-3">
+                <div class="col-12 col-md-6 col-lg-4">
+                  <div class="awaaz-gallery-card h-100">
+                    <div class="bi-dashboard-thumb-box" onclick="openIbmTelcoDashboard(0)">
+                      <img src="assets/images/cover page.png" alt="IBM Telco dashboard cover page" class="awaaz-card-thumb" loading="lazy">
+                      <div class="awaaz-hover-overlay"><span class="btn btn-sm btn-light rounded-pill px-3 shadow-sm"><i class="fa-solid fa-magnifying-glass-plus text-teal me-1"></i> Full View</span></div>
+                    </div>
+                    <div class="p-3">
+                      <span class="badge skill-badge-xs">Dashboard #1</span>
+                      <h6 class="card-title-dark fw-bold mt-2 mb-0">Cover Page</h6>
+                      <p class="text-secondary-custom small mt-2 mb-0">A professional introduction to the IBM Telco Customer Churn &amp; Revenue Analysis project. Highlights the key areas of customer behaviour, churn, revenue and retention analysis.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                  <div class="awaaz-gallery-card h-100">
+                    <div class="bi-dashboard-thumb-box" onclick="openIbmTelcoDashboard(1)">
+                      <img src="assets/images/Customer overview.png" alt="IBM Telco customer overview dashboard" class="awaaz-card-thumb" loading="lazy">
+                      <div class="awaaz-hover-overlay"><span class="btn btn-sm btn-light rounded-pill px-3 shadow-sm"><i class="fa-solid fa-magnifying-glass-plus text-teal me-1"></i> Full View</span></div>
+                    </div>
+                    <div class="p-3">
+                      <span class="badge skill-badge-xs">Dashboard #2</span>
+                      <h6 class="card-title-dark fw-bold mt-2 mb-0">Customer Overview</h6>
+                      <p class="text-secondary-custom small mt-2 mb-0">Provides an overview of the customer base through demographic and subscription-related insights. Explores customer distribution, service adoption and important customer characteristics.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                  <div class="awaaz-gallery-card h-100">
+                    <div class="bi-dashboard-thumb-box" onclick="openIbmTelcoDashboard(2)">
+                      <img src="assets/images/Customer behaviour and churn analysis.png" alt="IBM Telco customer behaviour and churn analysis dashboard" class="awaaz-card-thumb" loading="lazy">
+                      <div class="awaaz-hover-overlay"><span class="btn btn-sm btn-light rounded-pill px-3 shadow-sm"><i class="fa-solid fa-magnifying-glass-plus text-teal me-1"></i> Full View</span></div>
+                    </div>
+                    <div class="p-3">
+                      <span class="badge skill-badge-xs">Dashboard #3</span>
+                      <h6 class="card-title-dark fw-bold mt-2 mb-0">Customer Behaviour &amp; Churn Analysis</h6>
+                      <p class="text-secondary-custom small mt-2 mb-0">Examines customer behaviour and identifies patterns associated with customer churn. Highlights the role of contract types, services and customer preferences in retention.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                  <div class="awaaz-gallery-card h-100">
+                    <div class="bi-dashboard-thumb-box" onclick="openIbmTelcoDashboard(3)">
+                      <img src="assets/images/revenue and customer retention.png" alt="IBM Telco revenue and customer retention dashboard" class="awaaz-card-thumb" loading="lazy">
+                      <div class="awaaz-hover-overlay"><span class="btn btn-sm btn-light rounded-pill px-3 shadow-sm"><i class="fa-solid fa-magnifying-glass-plus text-teal me-1"></i> Full View</span></div>
+                    </div>
+                    <div class="p-3">
+                      <span class="badge skill-badge-xs">Dashboard #4</span>
+                      <h6 class="card-title-dark fw-bold mt-2 mb-0">Revenue &amp; Customer Retention</h6>
+                      <p class="text-secondary-custom small mt-2 mb-0">Explores revenue performance and customer retention patterns across different customer segments. Connects customer churn and subscription behaviour with potential revenue impact.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                  <div class="awaaz-gallery-card h-100">
+                    <div class="bi-dashboard-thumb-box" onclick="openIbmTelcoDashboard(4)">
+                      <img src="assets/images/key findings and insights.png" alt="IBM Telco key findings and insights dashboard" class="awaaz-card-thumb" loading="lazy">
+                      <div class="awaaz-hover-overlay"><span class="btn btn-sm btn-light rounded-pill px-3 shadow-sm"><i class="fa-solid fa-magnifying-glass-plus text-teal me-1"></i> Full View</span></div>
+                    </div>
+                    <div class="p-3">
+                      <span class="badge skill-badge-xs">Dashboard #5</span>
+                      <h6 class="card-title-dark fw-bold mt-2 mb-0">Key Findings &amp; Insights</h6>
+                      <p class="text-secondary-custom small mt-2 mb-0">Summarizes the major findings from the customer churn and revenue analysis. Highlights important business observations and opportunities to improve customer retention.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="ibmTelcoDashboardLightbox" style="display: none;">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <button type="button" class="btn btn-outline-teal btn-sm" onclick="closeIbmTelcoDashboard()">
+                  <i class="fa-solid fa-arrow-left me-1"></i> Back to all dashboards
+                </button>
+                <span class="badge bg-light text-dark border" id="ibmTelcoSlideCounter">1 of 5</span>
+              </div>
+              <div class="bi-lightbox-display position-relative mb-3">
+                <button type="button" class="awaaz-nav-arrow awaaz-arrow-prev" onclick="prevIbmTelcoDashboard()" aria-label="Previous dashboard"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="awaaz-lightbox-media text-center">
+                  <img id="ibmTelcoActiveImg" src="assets/images/cover page.png" alt="IBM Telco dashboard cover page" class="awaaz-active-img">
+                </div>
+                <button type="button" class="awaaz-nav-arrow awaaz-arrow-next" onclick="nextIbmTelcoDashboard()" aria-label="Next dashboard"><i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+              <div class="awaaz-lightbox-meta p-3 rounded-3">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                  <h6 class="fw-bold card-title-dark mb-0" id="ibmTelcoActiveTitle">1. Cover Page</h6>
+                  <div class="d-flex gap-2">
+                    <button type="button" class="btn btn-sm btn-secondary-glass" onclick="prevIbmTelcoDashboard()"><i class="fa-solid fa-chevron-left me-1"></i> Previous</button>
+                    <button type="button" class="btn btn-sm btn-primary-gradient" onclick="nextIbmTelcoDashboard()">Next <i class="fa-solid fa-chevron-right ms-1"></i></button>
+                  </div>
+                </div>
+                <p class="text-secondary-custom small mb-0" id="ibmTelcoActiveDesc"></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="mb-4">
+            <h6 class="card-title-dark fw-bold">Key Technologies Used</h6>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge skill-badge">Power BI</span>
+              <span class="badge skill-badge">Power Query</span>
+              <span class="badge skill-badge">DAX</span>
+              <span class="badge skill-badge">Data Cleaning &amp; Transformation</span>
+              <span class="badge skill-badge">Data Visualization</span>
+              <span class="badge skill-badge">Business Intelligence</span>
+              <span class="badge skill-badge">Exploratory Data Analysis</span>
+            </div>
+          </section>
+
+          <section>
+            <h6 class="card-title-dark fw-bold">Key Insights &amp; Findings</h6>
+            <ul class="text-secondary-custom ps-3 mb-0">
+              <li><strong>Customer Churn Analysis:</strong> Identifying customer attrition patterns and understanding factors associated with churn.</li>
+              <li><strong>Customer Behaviour Analysis:</strong> Exploring customer demographics, service subscriptions, contract types and payment preferences.</li>
+              <li><strong>Revenue Analysis:</strong> Examining revenue distribution and identifying customer segments contributing to revenue.</li>
+              <li><strong>Customer Retention Analysis:</strong> Understanding the relationship between customer tenure, subscription behaviour and retention.</li>
+              <li><strong>Business Recommendations:</strong> Highlighting opportunities to improve customer retention and reduce potential revenue loss.</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="modal-footer border-secondary-subtle d-flex flex-wrap justify-content-between align-items-center py-3 px-4">
+          <a href="https://github.com/swetha646/Power-BI_projects/blob/main/IBM%20Telco%20%E2%80%93%20Customer%20Churn%20%26%20Revenue%20Analytics.pbix" target="_blank" rel="noopener noreferrer" class="btn btn-outline-glow btn-sm">
+            <i class="fa-brands fa-github me-1"></i> View Project on GitHub
+          </a>
+          <button type="button" class="btn btn-primary-gradient btn-sm" data-bs-dismiss="modal">Close Gallery</button>
         </div>
       </div>
     </div>

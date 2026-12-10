@@ -112,88 +112,59 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* --------------------------------------------------------------------------
-     4. CONTACT FORM VALIDATION & INTERACTIVE FEEDBACK
-     Beginner Workshop Note:
-     This script performs frontend validation and simulates a smooth submission.
-     To forward emails to your personal inbox:
-     1. Sign up at https://formspree.io
-     2. Replace the form action with your unique Formspree URL:
-        <form action="https://formspree.io/f/YOUR_ID" method="POST">
+     4. CONTACT FORM VALIDATION
      -------------------------------------------------------------------------- */
   const contactForm = document.getElementById('contactForm');
   const formAlert = document.getElementById('formAlert');
-  const submitBtn = document.getElementById('submitBtn');
-  const btnText = document.getElementById('btnText');
-  const btnSpinner = document.getElementById('btnSpinner');
+  const contactResponseFrame = document.getElementById('contactFormResponseFrame');
+  const contactConfirmationModal = document.getElementById('contactConfirmationModal');
+  let contactSubmissionPending = false;
 
   if (contactForm) {
     contactForm.addEventListener('submit', (event) => {
-      event.preventDefault();
-      event.stopPropagation();
+      if (contactSubmissionPending) {
+        event.preventDefault();
+        return;
+      }
 
-      // Native HTML5 validation check
       if (!contactForm.checkValidity()) {
+        event.preventDefault();
         contactForm.classList.add('was-validated');
         showAlert('Please fill in all required fields with valid information.', 'warning');
         return;
       }
 
-      // Collect form field values
-      const senderName = document.getElementById('senderName')?.value.trim() || 'Visitor';
-      const senderEmail = document.getElementById('senderEmail')?.value.trim() || '';
-      const subject = document.getElementById('subject')?.value.trim() || '';
-      const message = document.getElementById('message')?.value.trim() || '';
-
-      // Simulate sending with loading spinner
-      toggleLoading(true);
-
-      setTimeout(() => {
-        toggleLoading(false);
-        contactForm.reset();
-        contactForm.classList.remove('was-validated');
-
-        // Show friendly success confirmation alert
-        showAlert(
-          `🎉 Thank you, <strong>${senderName}</strong>! Your message about "<em>${escapeHTML(subject)}</em>" has been submitted successfully.<br><small class="d-block mt-1">Note: Form validation succeeded! Integrate Formspree or EmailJS when hosting to receive real inbox emails.</small>`,
-          'success'
-        );
-      }, 1000);
+      contactForm.classList.remove('was-validated');
+      if (formAlert) {
+        formAlert.classList.add('d-none');
+      }
+      contactSubmissionPending = true;
     });
   }
 
-  function toggleLoading(isLoading) {
-    if (!submitBtn || !btnText || !btnSpinner) return;
+  if (contactForm && contactResponseFrame && contactConfirmationModal) {
+    contactResponseFrame.addEventListener('load', () => {
+      if (!contactSubmissionPending) return;
 
-    if (isLoading) {
-      submitBtn.disabled = true;
-      btnText.classList.add('d-none');
-      btnSpinner.classList.remove('d-none');
-    } else {
-      submitBtn.disabled = false;
-      btnText.classList.remove('d-none');
-      btnSpinner.classList.add('d-none');
-    }
+      contactSubmissionPending = false;
+      contactForm.reset();
+      bootstrap.Modal.getOrCreateInstance(contactConfirmationModal).show();
+    });
   }
 
   function showAlert(message, type) {
     if (!formAlert) return;
 
-    formAlert.className = `alert alert-${type === 'success' ? 'success' : 'danger'} alert-dismissible fade show mb-4`;
+    const icon = type === 'warning' ? 'fa-triangle-exclamation text-warning' : 'fa-circle-info text-info';
+    formAlert.className = `alert alert-${type} alert-dismissible fade show mb-4`;
     formAlert.innerHTML = `
       <div class="d-flex align-items-center">
-        <i class="fa-solid ${type === 'success' ? 'fa-circle-check text-success' : 'fa-circle-exclamation text-danger'} me-2 fs-5"></i>
+        <i class="fa-solid ${icon} me-2 fs-5"></i>
         <div>${message}</div>
       </div>
       <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     `;
     formAlert.classList.remove('d-none');
-  }
-
-  // Helper function to sanitize user input for HTML display
-  function escapeHTML(str) {
-    const p = document.createElement('p');
-    p.appendChild(document.createTextNode(str));
-    return p.innerHTML;
   }
 
   /* --------------------------------------------------------------------------
@@ -473,6 +444,49 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
   }
+
+  createModalGalleryController({
+    modalId: 'ibmTelcoModal',
+    gridId: 'ibmTelcoDashboardsGrid',
+    lightboxId: 'ibmTelcoDashboardLightbox',
+    imgId: 'ibmTelcoActiveImg',
+    titleId: 'ibmTelcoActiveTitle',
+    descId: 'ibmTelcoActiveDesc',
+    counterId: 'ibmTelcoSlideCounter',
+    globalPrefix: 'IbmTelcoDashboard',
+    items: [
+      {
+        num: 1,
+        title: 'Cover Page',
+        file: 'assets/images/cover page.png',
+        desc: 'Introduction to the IBM Telco customer churn and revenue analysis dashboards.'
+      },
+      {
+        num: 2,
+        title: 'Customer Overview',
+        file: 'assets/images/Customer overview.png',
+        desc: 'Overview of customer demographics, services, subscription patterns, and customer profile measures.'
+      },
+      {
+        num: 3,
+        title: 'Customer Behaviour & Churn Analysis',
+        file: 'assets/images/Customer behaviour and churn analysis.png',
+        desc: 'Explores customer behaviour and the service, contract, and payment patterns associated with churn.'
+      },
+      {
+        num: 4,
+        title: 'Revenue & Customer Retention',
+        file: 'assets/images/revenue and customer retention.png',
+        desc: 'Examines revenue performance alongside customer tenure, retention, and churn-related revenue loss.'
+      },
+      {
+        num: 5,
+        title: 'Key Findings & Insights',
+        file: 'assets/images/key findings and insights.png',
+        desc: 'Summarises the dashboard analysis and presents retention opportunities and business recommendations.'
+      }
+    ]
+  });
 
   createModalGalleryController({
     modalId: 'projectModal2',

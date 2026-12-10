@@ -890,6 +890,10 @@ section:not(.bg-dark-alt):not(.hero-section) {
   margin-top: auto;
 }
 
+.project-actions > :only-child {
+  grid-column: 1 / -1;
+}
+
 .project-actions .btn {
   width: 100%;
   min-height: 48px;
@@ -990,11 +994,6 @@ section:not(.bg-dark-alt):not(.hero-section) {
   align-items: center;
   justify-content: center;
   font-size: 1.1rem;
-}
-
-.alert-info-dark {
-  background: var(--color-teal-light);
-  border: 1px solid rgba(15, 139, 141, 0.25);
 }
 
 /* Modern Input Controls */
@@ -1437,6 +1436,10 @@ section:not(.bg-dark-alt):not(.hero-section) {
 @media (max-width: 575.98px) {
   .row.g-5 {
     --bs-gutter-x: 1.5rem;
+  }
+
+  .project-actions {
+    grid-template-columns: 1fr;
   }
 
   .gallery-filter-toolbar {
